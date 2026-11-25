@@ -37,3 +37,7 @@ Review the real Russian and English copy at wide desktop, narrow desktop and mob
 ## 2026-11-10 scope update
 
 The RuStore notice leads with code67 optional-ad scope and preserves the earlier code63 notice at rustore-code63.html. Existing reading layout, palette and typography remain unchanged. Russian and English paragraphs remain paired. No Stitch service was used.
+
+## 2026-11-25 Huawei scope update
+
+The main notice identifies Huawei build 76 in the scope summary and links to its purchase and checkout analytics section in the contents. English and Simplified Chinese paragraphs are paired with explicit language attributes. The Huawei section uses the existing heading scale, paragraph spacing and link styles. The separate RuStore notice retains its own scope.
